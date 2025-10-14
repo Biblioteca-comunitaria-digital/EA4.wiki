@@ -1,1 +1,2 @@
-[IEEE 830-Biblioteca Comunitaria Digital ](https://docs.google.com/document/d/1-w0MoWn_2STTflg0-CiEbXWrhaxGL2lAQxP7R1KmGd4/edit?usp=sharing)
+- [IEEE 830-Biblioteca Comunitaria Digital ](https://docs.google.com/document/d/1-w0MoWn_2STTflg0-CiEbXWrhaxGL2lAQxP7R1KmGd4/edit?usp=sharing)
+- [Diagrama Entidad Relación](https://drive.google.com/file/d/1koRvtczUXcc-WYl5eUipDOAusWRGNhxn/view?usp=sharing)
